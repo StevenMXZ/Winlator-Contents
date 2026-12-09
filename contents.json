@@ -363,6 +363,13 @@
     "verCode": "1",
     "remoteUrl": "https://github.com/StevenMXZ/Winlator-Contents/raw/refs/heads/main/FEXCore/2611.wcp"
   },
+
+  {
+    "type": "FEXCore",
+    "verName": "2612",
+    "verCode": "1",
+    "remoteUrl": "https://github.com/StevenMXZ/Winlator-Contents/raw/refs/heads/main/FEXCore/2612.wcp"
+  },
  
 {
     "type": "VKD3D",
@@ -419,4 +426,10 @@
     "verCode": "0",
     "remoteUrl": "https://github.com/StevenMXZ/Winlator-Contents/raw/refs/heads/main/VKD3D/vkd3d-3.0.1-Gamesir.wcp"
   }
+   {
+    "type": "VKD3D",
+    "verName": "3.2-arm64sc",
+    "verCode": "0",
+    "remoteUrl": "https://github.com/StevenMXZ/Winlator-Contents/raw/refs/heads/main/VKD3D/vkd3d-3.2-arm64sc.wcp"
+   }
 ]
